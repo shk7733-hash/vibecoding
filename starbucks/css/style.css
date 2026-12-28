@@ -358,8 +358,14 @@ img {
   padding-left: 80px;
 }
 
+.reserve-left img {
+  width: 340px;
+}
+
 .reserve-left .btn {
   margin-top: 25px;
+  padding: 10px 34px;
+  font-size: 16px;
   border-color: #c89d66;
   color: #c89d66;
 }
