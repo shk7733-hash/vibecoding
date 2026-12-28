@@ -164,19 +164,19 @@ img {
 }
 
 .visual-drink1 {
-  left: 20px;
+  left: 10px;
   bottom: 40px;
   z-index: 2;
 }
 
 .visual-drink2 {
-  right: 140px;
-  top: 30px;
+  right: 170px;
+  top: 65px;
   z-index: 1;
 }
 
 .visual-drink3 {
-  right: 10px;
+  right: -20px;
   bottom: 30px;
   z-index: 3;
 }
