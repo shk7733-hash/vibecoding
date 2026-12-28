@@ -352,14 +352,26 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 40px;
 }
 
 .reserve-left {
   padding-left: 20px;
+  flex-shrink: 0;
 }
 
 .reserve-left img {
-  width: 420px;
+  width: 380px;
+}
+
+.reserve-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.reserve-right img {
+  max-width: 620px;
 }
 
 .reserve-left .btn {
