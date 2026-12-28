@@ -170,16 +170,16 @@ img {
 }
 
 .visual-drink2 {
-  width: 210px;
-  right: 200px;
-  bottom: 70px;
+  width: 280px;
+  right: 170px;
+  bottom: 60px;
   z-index: 1;
 }
 
 .visual-drink3 {
-  width: 210px;
-  right: 0;
-  bottom: 35px;
+  width: 280px;
+  right: -10px;
+  bottom: 25px;
   z-index: 3;
 }
 
