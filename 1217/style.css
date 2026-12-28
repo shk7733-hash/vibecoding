@@ -1,0 +1,116 @@
+/* 선택자(어디를)는 적혀 있어요. 속성(무엇을)과 값(어떻게)을 채워요. */
+
+/* 초기화 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 페이지 전체 */
+body {
+  background-color: #faf7f2;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* 머리글 */
+header {
+  background-color: #35745a;
+  color: #ffffff;
+  text-align: center;
+  padding: 48px 32px;
+  border-radius: 16px;
+}
+
+/* 머리글 안의 메뉴 링크만 */
+nav a {
+  display: inline-block;
+  color: #ffffff;
+  margin: 24px 8px 0;
+}
+
+/* 카드 3장을 감싼 상자 */
+.cards {
+display: flex;
+}
+
+/* 카드 3장 모두 */
+.card {
+  flex: 1;
+  margin: 0 9px;
+  background-color: #ffffff;
+  padding: 24px;
+  border: 2px solid #E5DCD0;
+  border-radius: 16px;
+}
+
+/* 가격 글자 */
+.price {
+margin: 8px;
+font-size: 24px;
+font-weight: bolder;
+}
+
+/* 카드 안의 신청 버튼 */
+.button {
+  display: block;
+  width: 100%;
+  background-color: #1b4332;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* 버튼에 마우스를 올렸을 때 */
+.button:hover {
+background-color: #b5472f;
+}
+
+/* 두 번째 카드 하나만 */
+.card:nth-child(2) {
+  border-color: #b5472f;
+  background-color: #fde8e8;
+}
+
+.card:nth-child(2)::before {
+  content: "마감임박";
+  display: block;
+  font-weight: bold;
+  color: #b5472f;
+  margin-bottom: 8px;
+}
+
+/* 신청 구역 (하나뿐) */
+#apply {
+  margin-top: 40px;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 16px;
+}
+
+#apply input,
+#apply select,
+#apply button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+#apply button {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+
+h2 {
+  margin-top: 24px;
+}
+
+footer > p {
+  text-align: center;
+}

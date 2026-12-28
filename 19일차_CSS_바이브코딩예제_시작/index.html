@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>하루공방 | 원데이 클래스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 머리글 -->
+  <header>
+    <h1>하루공방</h1>
+    <p>퇴근 후 두 시간, 내 손으로 만드는 하루</p>
+    <nav>
+      <a href="#classes">클래스 보기</a>
+      <a href="#apply">신청하기</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 클래스 카드 3장: 모두 class="card" -->
+    <section id="classes">
+      <h2>1월 클래스</h2>
+
+      <div class="cards">
+        <article class="card">
+          <h3>🏺 도자기 컵 만들기</h3>
+          <p class="info">1월 9일 토요일 · 2시간</p>
+          <p class="price">45,000원</p>
+          <a class="button" href="#apply">신청하기</a>
+        </article>
+
+        <article class="card">
+          <h3>🕯️ 향초 만들기</h3>
+          <p class="info">1월 16일 토요일 · 1시간 30분</p>
+          <p class="price">35,000원</p>
+          <a class="button" href="#apply">신청하기</a>
+        </article>
+
+        <article class="card">
+          <h3>🍞 소금빵 굽기</h3>
+          <p class="info">1월 23일 토요일 · 3시간</p>
+          <p class="price">50,000원</p>
+          <a class="button" href="#apply">신청하기</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 신청 폼: 페이지에 하나뿐이라 id="apply" -->
+    <section id="apply">
+      <h2>신청하기</h2>
+      <form>
+        <label for="name">이름</label>
+        <input type="text" id="name" placeholder="홍길동">
+
+        <label for="pick">클래스</label>
+        <select id="pick">
+          <option>도자기 컵 만들기</option>
+          <option>향초 만들기</option>
+          <option>소금빵 굽기</option>
+        </select>
+
+        <button type="button">신청 완료</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>하루공방 · 매주 월요일 쉬어요</p>
+  </footer>
+
+</body>
+</html>

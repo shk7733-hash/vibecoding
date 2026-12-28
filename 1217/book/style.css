@@ -1,0 +1,331 @@
+/* 초기화 */
+* {
+
+}
+
+/* 페이지 전체 */
+body {
+background-color: rgb(250, 250, 242);
+}
+
+/* 머리글 */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #1b365d;
+}
+
+.logo::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 20px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 20'%3E%3Crect x='0' y='4' width='12' height='14' rx='2' fill='%2374c69d'/%3E%3Crect x='5' y='2' width='12' height='14' rx='2' fill='%23ff8fab'/%3E%3Crect x='10' y='0' width='12' height='14' rx='2' fill='%2372efdd'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.site-nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #1b365d;
+}
+
+/* 히어로 구역 */
+.hero {
+  background-color: #1b365d;
+  color: #ffffff;
+  text-align: left;
+  padding: 30px 32px;
+  border-radius: 16px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #f4c542;
+  color: #1b365d;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.hero h1 {
+
+}
+
+.hero-desc {
+
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #c8553d;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 16px;
+}
+
+/* 이번 시즌 모임 */
+.clubs {
+
+}
+
+.clubs h2 {
+
+}
+
+.club-list {
+  display: flex;
+  gap: 18px;
+}
+
+.club-card {
+  flex: 1;
+  background-color: #ffffff;
+  border: 2px solid #c9b99b;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.club-time {
+
+}
+
+.club-card h3 {
+
+}
+
+.club-book {
+
+}
+
+.club-seats {
+
+}
+
+/* 이렇게 진행해요 */
+.how {
+
+}
+
+.how h2 {
+
+}
+
+.how-list {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.how-list li {
+  flex: 1;
+  border: 2px solid #ffffff;
+  background-color: #f3ede2;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.how-list h3 {
+
+}
+
+/* 신청 안내 */
+.join {
+
+}
+
+.join h2 {
+
+}
+
+.join p {
+
+}
+
+.join-btn {
+
+}
+
+/* 바닥글 */
+.site-footer {
+
+}
+/* 초기화 */
+* {
+
+}
+
+/* 페이지 전체 */
+body {
+
+}
+
+/* 머리글 */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #1b365d;
+}
+
+.logo::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 20px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 20'%3E%3Crect x='0' y='4' width='12' height='14' rx='2' fill='%2374c69d'/%3E%3Crect x='5' y='2' width='12' height='14' rx='2' fill='%23ff8fab'/%3E%3Crect x='10' y='0' width='12' height='14' rx='2' fill='%2372efdd'/%3E%3C/svg%3E") no-repeat center / contain;
+}
+
+.site-nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #1b365d;
+}
+
+/* 히어로 구역 */
+.hero {
+  background-color: #1b365d;
+  color: #ffffff;
+  text-align: left;
+  padding: 30px 32px;
+  border-radius: 16px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #f4c542;
+  color: #1b365d;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.hero h1 {
+
+}
+
+.hero-desc {
+
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #c8553d;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 16px;
+}
+
+/* 이번 시즌 모임 */
+.clubs {
+
+}
+
+.clubs h2 {
+
+}
+
+.club-list {
+  display: flex;
+  gap: 18px;
+}
+
+.club-card {
+  flex: 1;
+  background-color: #ffffff;
+  border: 2px solid #c9b99b;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.club-time {
+
+}
+
+.club-card h3 {
+
+}
+
+.club-book {
+
+}
+
+.club-seats {
+
+}
+
+/* 이렇게 진행해요 */
+.how {
+
+}
+
+.how h2 {
+
+}
+
+.how-list {
+  display: flex;
+  gap: 18px;
+  list-style: none;
+  padding: 0;
+}
+
+.how-list li {
+  flex: 1;
+  border: 2px solid #ffffff;
+  background-color: #f3ede2;
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.how-list h3 {
+
+}
+
+/* 신청 안내 */
+.join {
+
+}
+
+.join h2 {
+
+}
+
+.join p {
+
+}
+
+.join-btn {
+
+}
+
+/* 바닥글 */
+.site-footer {
+
+}
+
